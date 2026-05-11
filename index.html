@@ -1,0 +1,112 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>📊 SalesPro</h2>
+
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>Analytics</li>
+                <li>Revenue</li>
+                <li>Customers</li>
+                <li>Reports</li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Bar -->
+            <div class="topbar">
+                <h1>Sales Dashboard</h1>
+
+                <div class="profile">
+                    👤 Admin
+                </div>
+            </div>
+
+            <!-- Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Sales</h3>
+                    <p>₹4,85,000</p>
+                    <span>+18% this month</span>
+                </div>
+
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <p>2,450</p>
+                    <span>+9% growth</span>
+                </div>
+
+                <div class="card">
+                    <h3>New Customers</h3>
+                    <p>1,250</p>
+                    <span>+12% increase</span>
+                </div>
+
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <p>₹8,75,000</p>
+                    <span>+22% revenue</span>
+                </div>
+
+            </div>
+
+            <!-- Charts -->
+            <div class="charts-grid">
+
+                <div class="chart-card">
+                    <h3>Monthly Sales</h3>
+                    <canvas id="barChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Revenue Trend</h3>
+                    <canvas id="lineChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Product Categories</h3>
+                    <canvas id="pieChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Regional Sales</h3>
+                    <canvas id="doughnutChart"></canvas>
+                </div>
+
+                <div class="chart-card full-width">
+                    <h3>Quarterly Performance</h3>
+                    <canvas id="radarChart"></canvas>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
